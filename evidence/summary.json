@@ -1,0 +1,17 @@
+{
+  "rows": 1338,
+  "overall_median_charge": 9382.03,
+  "by_smoking_status": {
+    "no": {
+      "count": 1064,
+      "mean": 8434.27,
+      "median": 7345.41
+    },
+    "yes": {
+      "count": 274,
+      "mean": 32050.23,
+      "median": 34456.35
+    }
+  },
+  "age_charge_correlation": 0.299
+}
